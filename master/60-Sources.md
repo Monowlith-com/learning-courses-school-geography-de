@@ -2,9 +2,9 @@
 document_id: school_geography_de:quellenverzeichnis
 series_id: school_geography_de:_index
 series_part: 105
-document_version: 1.0.2
+document_version: 1.0.3
 created: '2026-11-27'
-updated: '2026-11-30'
+updated: '2026-12-03'
 title: Quellenverzeichnis – Geografie
 author: Stephan Kühn
 document_type: Quellenverzeichnis
@@ -246,6 +246,8 @@ Die Quellen sind nach eindeutiger URL zusammengefasst. Lektionslinks führen zu 
 - [WTO – Global Value Chain Development Report 2025 – Rewiring GVCs in a Changing Global Economy](https://www.wto.org/english/res_e/publications_e/gvcreport2025_e.htm) · Fundstelle 8–13 · Zuletzt abgerufen: 2026-11-26 · Lektionen: [M10-L3](30-M10-L03.md#S7), [M10-L5](30-M10-L05.md#S7)
 - [WTO – Trade in value added: what is the country of origin in an interconnected world?](https://www.wto.org/english/res_e/statis_e/miwi_e/background_paper_e.htm) · Fundstelle 13–28, 44–48 · Zuletzt abgerufen: 2026-11-26 · Lektionen: [M10-L3](30-M10-L03.md#S7), [M10-L5](30-M10-L05.md#S7), [M17-L3](30-M17-L03.md#S7)
 
+- [NOAA – What is the Atlantic Meridional Overturning Circulation (AMOC)?](https://oceanservice.noaa.gov/facts/amoc.html) · Z. 5–12; Umwälzung und mögliche Abschwächung · Zuletzt abgerufen: 2026-11-29 · Verwendet in: [M13-L4](30-M13-L04.md)
+
 ## Lehrplan- und ergänzende Recherchegrundlagen {#S3}
 
 Diese Einträge wurden im Recherche- oder Strukturplan geführt; sie sind nicht als direkt verwendete Lektionsbelege ausgewiesen.
@@ -275,7 +277,6 @@ Diese Einträge wurden im Recherche- oder Strukturplan geführt; sie sind nicht 
 ## Navigation {#S4}
 
 [Kursübersicht](20-Overview.md) · [Lern- und Studienweg](50-Study-Path.md)
-
 
 ## Einführung – Quellenzuordnung {#S5}
 
